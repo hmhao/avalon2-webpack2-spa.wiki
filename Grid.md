@@ -1,7 +1,7 @@
 # 参数
 - `title: String` // 表格标题
-- `style: Array\<String\>` // 表格样式，参考`bootstrap`
-- `columns: Array\<Object\>` // 表格列定义
+- `style: Array<String>` // 表格样式，参考`bootstrap`
+- `columns: Array<Object>` // 表格列定义
   - `field: String` // 字段名
   - `title: String` // 标题
   - `width: String` // 列宽度
