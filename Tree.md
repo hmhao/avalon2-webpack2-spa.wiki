@@ -20,12 +20,12 @@
 - `toggleSelect(node)` // 展开或收起指定`node`
 
 # 事件
-- onBeforeSelect
-- onSelect
-- onBeforeExpand
-- onExpand
-- onBeforeCollapse
-- onCollapse
-- onCheck
+- `onBeforeSelect`
+- `onSelect`
+- `onBeforeExpand`
+- `onExpand`
+- `onBeforeCollapse`
+- `onCollapse`
+- `onCheck`
 
 # [例子](https://github.com/hmhao/avalon2-webpack2-spa/blob/master/src/page/TreePanel.js)
