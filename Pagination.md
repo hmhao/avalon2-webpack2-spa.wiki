@@ -16,5 +16,5 @@
 - `onPageChange`
 
 # 例子
-[例子1](https://github.com/hmhao/avalon2-webpack2-spa/blob/master/src/page/ListPanel.js)
-[例子2](https://github.com/hmhao/avalon2-webpack2-spa/blob/master/src/page/GridPanel.js)
+- [例子1](https://github.com/hmhao/avalon2-webpack2-spa/blob/master/src/page/ListPanel.js)
+- [例子2](https://github.com/hmhao/avalon2-webpack2-spa/blob/master/src/page/GridPanel.js)
