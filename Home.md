@@ -16,7 +16,7 @@ Welcome to the avalon2-webpack2-spa wiki!
   - `store` // 状态管理，使用[avalonx](https://github.com/hmhao/avalonx)
   - `ajax` // 可代理请求返回测试数据
   - `App.js` // 应用根组件
-  - `avalon.extent.js` // avalon扩展
+  - `avalon.extent.js` // avalon2扩展
   - `main.js` // 应用主入口
 - `static` // 静态资源目录
 
