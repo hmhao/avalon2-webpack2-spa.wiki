@@ -12,8 +12,8 @@
 - control: Boolean // 是否显示控制器（左右切换箭头），默认值true
 
 # 方法
-- prev() //向前
-- next() //向后
+- prev() // 向前
+- next() // 向后
 - to(index) // 跳转到index项
 
 # 事件
