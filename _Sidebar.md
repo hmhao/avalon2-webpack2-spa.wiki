@@ -9,3 +9,6 @@
   - [Modal](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Modal)
   - [Pagination](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Pagination)
   - [Panel](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Panel)
+  - [Tabs](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Tabs)
+  - [Tree](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Tree)
+  - [Typeahead](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Typeahead)
