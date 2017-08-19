@@ -2,3 +2,5 @@
 - [组件](https://github.com/hmhao/avalon2-webpack2-spa/wiki/%E7%BB%84%E4%BB%B6)
   - [Accordion组件](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Accordion%E7%BB%84%E4%BB%B6)
   - [Alter组件](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Alter%E7%BB%84%E4%BB%B6)
+  - [Carousel组件](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Carousel%E7%BB%84%E4%BB%B6)
+  - [Datepicker组件](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Datepicker%E7%BB%84%E4%BB%B6)
