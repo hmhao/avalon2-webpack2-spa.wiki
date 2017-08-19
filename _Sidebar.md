@@ -6,3 +6,6 @@
   - [Datepicker](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Datepicker)
   - [Dropdown](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Dropdown)
   - [Grid](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Grid)
+  - [Modal](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Modal)
+  - [Pagination](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Pagination)
+  - [Panel](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Panel)
