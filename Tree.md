@@ -1,6 +1,6 @@
 # 参数
-- `nodes: Array\<Object\>` // 树节点
-  - `nodes: Array\<Object\>` // 树子节点
+- `nodes: Array<Object>` // 树节点
+  - `nodes: Array<Object>` // 树子节点
   - `text: String` // 树节点文本
   - `state: String` // 树节点状态，可选值`expand`和`collapse`
 - `$nodeIcon`: String // 节点图标`class`，默认值`''`
