@@ -1,5 +1,5 @@
 # 参数
-- `$source: Array\<String\>` // 数据源，可以是`html`字符串
+- `$source: Array<String>` // 数据源，可以是`html`字符串
 - `itemLength: Number` // 下拉菜单中显示的最大的条目数，默认值`4`
 - `minLength: Number` // 触发提示所需的最小字符个数，默认值`1`
 
