@@ -4,8 +4,8 @@
 - `currentPage: Number` // 当前页，默认值`1`
 - `align: Number` // 对齐，可选值 `-1`:左 | `0`:中 | `1`:右，默认值`-1`
 - `firstText: String` // 首页文本，空字符时不显示，默认值`''`
-- `prevText: String` // 上一页文本，默认值上一页
-- `nextText: String` // 下一页文本，默认值下一页
+- `prevText: String` // 上一页文本，默认值`上一页`
+- `nextText: String` // 下一页文本，默认值`下一页`
 - `lastText: String` // 末页文本，空字符时不显示，默认值`''`
 
 # 方法
