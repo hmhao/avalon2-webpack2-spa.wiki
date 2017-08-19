@@ -1,5 +1,5 @@
 # 参数
-- `tabs: Array\<Object\>` // 标签页
+- `tabs: Array<Object>` // 标签页
   - `title: String` // 标题
   - `content: String` // 内容，可以是`html`字符串
 - `index: Number` // 当前激活的标签`index`值，默认值`0`
