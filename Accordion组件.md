@@ -1,7 +1,7 @@
 # 参数
 - `accordion: Array\<Object\>`
-  - `title: String` // accordion标题
-  - `content: String` // 可以是html字符串
+  - `title: String` // `accordion`标题
+  - `content: String` // 可以是`html`字符串
   - `active: Boolean` // 是否打开，默认值`false`
 - `multiple: Boolean` // 是否允许多开，默认值`false`
 
