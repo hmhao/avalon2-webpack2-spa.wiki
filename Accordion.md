@@ -1,5 +1,5 @@
 # 参数
-- `accordion: Array\<Object\>`
+- `accordion: Array<Object>`
   - `title: String` // `accordion`标题
   - `content: String` // 可以是`html`字符串
   - `active: Boolean` // 是否打开，默认值`false`
