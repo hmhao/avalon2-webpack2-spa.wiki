@@ -21,10 +21,10 @@ assetsPublicPath: '/avalon2-webpack2-spa/'
 2. 在组件内使用import或者require引入组件样式
 `import '@/assets/css/style.css'`
 
-- ## 组件方法内还能使用`$watch`，`$fire`等vm的函数吗？#<br>
+- ## 组件方法内还能使用`$watch`，`$fire`等vm的函数吗？<br>
 组件方法的上下文（this）都是指向当前的组件vm，除beforeCreate钩子
 
-- ## 组件方法内如何获取其他组件的vm？#<br>
+- ## 组件方法内如何获取其他组件的vm？<br>
 1. 组件模板内对子组件使用ref指令，那么可以通过`this.$$ref`获取该子组件vm<br>
 ```html
 <!--ms-grid这个组件实例在当前组件中的引用名是grid1-->
