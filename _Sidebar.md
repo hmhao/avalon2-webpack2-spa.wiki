@@ -13,3 +13,4 @@
   - [Tree](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Tree)
   - [Typeahead](https://github.com/hmhao/avalon2-webpack2-spa/wiki/Typeahead)
 - [路由](https://github.com/hmhao/avalon2-webpack2-spa/wiki/%E8%B7%AF%E7%94%B1)
+- [FAQ](https://github.com/hmhao/avalon2-webpack2-spa/wiki/FAQ)
